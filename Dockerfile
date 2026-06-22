@@ -26,4 +26,4 @@ WORKDIR /app/backend
 EXPOSE 3001
 
 # Start backend server
-CMD ["node", "server.js"]
+CMD ["node", "/app/backend/server.js"]
