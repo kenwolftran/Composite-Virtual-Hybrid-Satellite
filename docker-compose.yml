@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      - SATELLITE_ID=19881201TRANTRONGKHAKENNYKHIA
+      - SECRET_KEY=${SECRET_KEY:-your_secure_random_key_here_32_bytes}
+      - ENCRYPTION_KEY=${ENCRYPTION_KEY:-your_secure_encryption_key_here_32_bytes}
+      - TWITTER_BEARER_TOKEN=${TWITTER_BEARER_TOKEN}
+      - NEWS_API_KEY=${NEWS_API_KEY}
+      - OPENWEATHER_API_KEY=${OPENWEATHER_API_KEY}
+      - COINGECKO_API_KEY=${COINGECKO_API_KEY}
+      - NODE_ENV=production
+      - PORT=3001
+    restart: unless-stopped
